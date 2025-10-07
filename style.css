@@ -1,0 +1,539 @@
+body {
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+}
+
+a {
+  text-decoration: none;
+  color: black;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+}
+
+.top {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: black;
+  height: 80px;
+}
+
+#title {
+  display: inline-block;
+  padding: 10px;
+  color: white;
+}
+
+#logo {
+  width: 50px;
+}
+
+.slide-container {
+  width: 100%;
+  padding-bottom: 5px;
+  margin-bottom: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  background-color: black;
+  color: white;
+}
+
+.slide {
+  display: inline-block;
+  padding-left: 100%;
+  animation: slide 15s linear infinite;
+}
+
+@keyframes slide {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+/* ---------- NavBar ---------- */
+.navbar {
+  background-color: #fca311;
+  margin: 0;
+  padding: 5px;
+  display: flex;
+  gap: 100px;
+  padding: 10px;
+}
+
+.navbar a {
+  display: inline-block;
+  padding: 8px 12px;
+
+  transition: transform 0.3s ease;
+}
+.navbar a:hover {
+  transform: scale(1.3);
+}
+
+.search-bar {
+  padding-top: 5px;
+  padding-left: 20px;
+}
+
+#search {
+  height: 25px;
+  width: 350px;
+  padding-left: 10px;
+}
+
+.search-button {
+  height: 24px;
+}
+
+/* ---------- Trending section ---------- */
+.trend-title {
+  color: black;
+  text-align: left;
+  margin-left: 60px;
+}
+
+.trendreceipe {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.trendreceipe img {
+  height: 200px;
+  width: 200px;
+  border-radius: 5px;
+  border: 3px solid transparent; /* start invisible */
+  border-radius: 10px;
+  transition: transform 0.3s linear;
+}
+
+.trendreceipe img:hover {
+  transform: translateY(-5px);
+}
+
+.trendreceipe p {
+  transition: transform 0.3s ease;
+}
+
+.trendreceipe p:hover {
+  transform: scale(1.3);
+}
+
+/* ---------- Popular section ---------- */
+.popular-title {
+  color: black;
+  text-align: left;
+  margin-left: 60px;
+}
+
+.popular {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 50px;
+  padding-left: 60px;
+}
+
+.popular a {
+  display: block;
+  width: 280px;
+  text-decoration: none;
+  color: #000;
+}
+
+.popular img {
+  height: 220px;
+  width: 220px;
+  margin-left: 40px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  display: block;
+  transition: transform 0.3s linear;
+}
+
+.popular img:hover {
+  transform: translateY(-5px);
+}
+
+.popular p {
+  margin: 5px 0;
+  margin-left: 25px;
+  font-size: 14px;
+  line-height: 1.4;
+  padding-top: 3px;
+  word-wrap: break-word;
+  transition: transform 0.3s ease;
+}
+
+.popular p:hover {
+  transform: scale(1.2);
+}
+
+/* ---------- Video section ---------- */
+.video {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.video iframe {
+  border-radius: 10px;
+  width: 100%;
+  max-width: 560px;
+  aspect-ratio: 16/9;
+}
+
+/* ---------- Explore more section ---------- */
+.explore-title {
+  background-color: #000000;
+  margin-bottom: 0px;
+  padding: 40px;
+  color: #f77f00;
+}
+
+.explore-more {
+  background-color: #000000;
+  margin-top: 0px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 40px;
+  padding: 40px;
+}
+
+.explore-more .breakfast,
+.curry,
+.rice,
+.sweet,
+.snack,
+.prasadam,
+.starter,
+.dessert,
+.bake,
+.pickle,
+.summer,
+.egg,
+.wedding {
+  transition: transform 0.2s linear;
+}
+
+.explore-more .breakfast:hover,
+.curry:hover,
+.rice:hover,
+.sweet:hover,
+.snack:hover,
+.prasadam:hover,
+.starter:hover,
+.dessert:hover,
+.bake:hover,
+.pickle:hover,
+.summer:hover,
+.egg:hover,
+.wedding:hover {
+  transform: scale(1.1);
+}
+
+.explore-more img {
+  height: 60px;
+  width: 65px;
+  padding-top: 10px;
+}
+
+.explore-more p {
+  font-size: 15px;
+  margin: 0px;
+  color: #000000;
+  font-weight: bold;
+}
+
+.explore-more p:hover {
+  text-decoration: underline;
+}
+
+.breakfast {
+  height: 110px;
+  width: 140px;
+  background-color: white;
+  padding-bottom: 10px;
+  border-radius: 10px;
+}
+
+.curry {
+  height: 110px;
+  width: 140px;
+  background-color: white;
+  padding-bottom: 10px;
+  border-radius: 10px;
+}
+
+.rice {
+  height: 110px;
+  width: 140px;
+  background-color: white;
+  padding-bottom: 10px;
+  border-radius: 10px;
+}
+
+.sweet {
+  height: 110px;
+  width: 140px;
+  background-color: white;
+  padding-bottom: 10px;
+  border-radius: 10px;
+}
+
+.snack {
+  height: 110px;
+  width: 140px;
+  background-color: white;
+  padding-bottom: 10px;
+  border-radius: 10px;
+}
+
+.prasadam {
+  height: 110px;
+  width: 140px;
+  background-color: white;
+  padding-bottom: 10px;
+  border-radius: 10px;
+}
+
+.starter {
+  height: 110px;
+  width: 140px;
+  background-color: white;
+  padding-bottom: 10px;
+  border-radius: 10px;
+}
+
+.dessert {
+  height: 110px;
+  width: 140px;
+  background-color: white;
+  padding-bottom: 10px;
+  border-radius: 10px;
+}
+
+.bake {
+  height: 110px;
+  width: 140px;
+  background-color: white;
+  padding-bottom: 10px;
+  border-radius: 10px;
+}
+
+.pickle {
+  height: 110px;
+  width: 140px;
+  background-color: white;
+  padding-bottom: 10px;
+  border-radius: 10px;
+}
+
+.summer {
+  height: 110px;
+  width: 140px;
+  background-color: white;
+  padding-bottom: 10px;
+  border-radius: 10px;
+}
+
+.summer p {
+  width: 70px;
+  padding-left: 35px;
+}
+
+.egg {
+  height: 110px;
+  width: 140px;
+  background-color: white;
+  padding-bottom: 10px;
+  border-radius: 10px;
+}
+
+.wedding {
+  height: 110px;
+  width: 140px;
+  background-color: white;
+  padding-bottom: 10px;
+  border-radius: 10px;
+}
+
+/* ---------- Contact section ---------- */
+.contact-us {
+  max-width: 500px;
+  margin: 80px auto;
+  background: #000000;
+  padding: 50px 40px;
+
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  font-family: "Poppins", sans-serif;
+}
+
+.contact-title {
+  text-align: center;
+  color: #fca311;
+  font-size: 28px;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+}
+
+.contact-us form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding-left: 10px;
+}
+
+.contact-us input,
+.contact-us textarea {
+  width: 450px;
+  padding: 13px 12px;
+  border: 2px solid white;
+  border-radius: 10px;
+  font-size: 16px;
+  transition: border-color 0.3s;
+  transition: transform 0.5s ease;
+  outline: none;
+}
+
+.contact-us input:focus,
+.contact-us textarea:focus {
+  border-color: #fca311;
+  box-shadow: 0 0 5px #fca311;
+}
+
+.contact-us input:hover,
+.contact-us textarea:hover {
+  transform: translateY(-4px);
+}
+
+.contact-us textarea {
+  height: 120px;
+}
+
+.contact-button {
+  background: #fca311;
+  color: #000000;
+  width: 150px;
+  font-size: 17px;
+  padding: 12px 0;
+  margin-left: 170px;
+  border-radius: 10px;
+  text-align: center;
+  border: none;
+  transition: transform 0.2s linear;
+}
+
+.contact-button:hover {
+  transform: scale(1.1);
+}
+
+.contact-title {
+  font-size: 24px;
+}
+
+/* ---------- Subscribe Popup ---------- */
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: none; /* Hidden initially */
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.popup-overlay:target {
+  display: flex;
+}
+
+.popup {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  width: 300px;
+  position: relative;
+}
+
+.popup .close {
+  position: absolute;
+  top: 5px;
+  right: 10px;
+  text-decoration: none;
+  font-size: 20px;
+  color: black;
+}
+
+.popup input {
+  width: 80%;
+  padding: 8px;
+  margin: 10px 0;
+}
+
+.popup button {
+  background: #ff7043;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.popup button:hover {
+  background: #e25d35;
+}
+
+/* ----------- Footer -------------  */
+.footer p {
+  margin: 0;
+}
+
+.disclaimer {
+  padding-left: 60px;
+  padding-right: 60px;
+}
+
+.footer {
+  background-color: #000000;
+  color: #fff;
+  text-align: center;
+  padding: 25px 10px;
+
+  margin-top: 50px;
+}
+
+.footer-links {
+  margin-bottom: 10px;
+}
+
+.footer-links a {
+  color: #fca311;
+  text-decoration: none;
+  margin: 0 12px;
+  font-size: 15px;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #fff;
+}
+
+.footer-copy {
+  font-size: 14px;
+  color: #ccc;
+}
